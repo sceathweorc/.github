@@ -13,12 +13,13 @@ The target can also be a database or a framework. An Argia store for one
 vector database counts, and so does Lacewing or Antlion plugged into
 ElysiaJS.
 
-## What a wrapper owns
+## What constitutes a wrapper
 
-The quirks of its target. For an API that means the endpoints, the auth
-header, the paging and the error bodies. For a database it is the driver and
-the query dialect, and for a framework it is the plugin API and the request
-lifecycle. Everything else belongs to the Smiduweorc project underneath.
+For an API that means the endpoints, the auth
+header, the paging and the error bodies + handling the minor weirdness that may come.
+For a database it is the driver and the query dialect,
+and for a framework it is the plugin API and the requestlifecycle.
+Everything else belongs to the Smiduweorc project underneath.
 
 Not included:
 - Retries, timeouts and breakers. Use Firefly around the call.
